@@ -1,0 +1,35 @@
+# AWS (Global, excluding AWS China and generic cloudfront.net)
+# Sources:
+#   AWS Management Console / Sign-In / IAM Identity Center allowlist docs
+#   v2fly/domain-list-community data/aws
+
+# Brand TLD (console.aws, signin.aws, api.aws, app.aws, sso.aws, chime.aws, repost.aws)
+DOMAIN-SUFFIX,aws
+
+# Core API, Console, Sign-In, SSO & Static Assets
+DOMAIN-SUFFIX,amazonaws.com
+DOMAIN-SUFFIX,aws.amazon.com
+DOMAIN-SUFFIX,awsstatic.com
+DOMAIN-SUFFIX,awsapps.com
+DOMAIN-SUFFIX,a2z.com
+DOMAIN-SUFFIX,aws.dev
+DOMAIN-SUFFIX,amazonwebservices.com
+DOMAIN-SUFFIX,awswaf.com
+DOMAIN-SUFFIX,aws-border.com
+
+# AWS Services & Auth
+DOMAIN-SUFFIX,amazoncognito.com
+DOMAIN-SUFFIX,amazonses.com
+DOMAIN-SUFFIX,amazonworkdocs.com
+DOMAIN-SUFFIX,amplifyapp.com
+DOMAIN-SUFFIX,amplifyframework.com
+DOMAIN-SUFFIX,aws.com
+DOMAIN-SUFFIX,awsapprunner.com
+DOMAIN-SUFFIX,awsautopilot.com
+DOMAIN-SUFFIX,awsautoscaling.com
+DOMAIN-SUFFIX,awsbraket.com
+DOMAIN-SUFFIX,awscloud.com
+DOMAIN-SUFFIX,awsglobalaccelerator.com
+DOMAIN-SUFFIX,awstrack.me
+DOMAIN-SUFFIX,awstrust.com
+DOMAIN-SUFFIX,elasticbeanstalk.com
