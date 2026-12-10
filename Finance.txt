@@ -72,3 +72,6 @@ DOMAIN-SUFFIX,hsbctrinkaus.de
 
 # PayMe by HSBC
 DOMAIN-SUFFIX,vv1865.com
+
+# Charles Schwab
+DOMAIN-SUFFIX,schwab.com
