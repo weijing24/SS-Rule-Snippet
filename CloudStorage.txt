@@ -16,3 +16,10 @@ DOMAIN-SUFFIX,dropboxusercontent.com
 # Mega
 DOMAIN-SUFFIX,mega.nz
 DOMAIN-SUFFIX,mega.co.nz
+# Google Drive
+DOMAIN-SUFFIX,drive.google.com
+DOMAIN-SUFFIX,docs.google.com
+DOMAIN-SUFFIX,googledrive.com
+DOMAIN-SUFFIX,googleusercontent.com
+PROCESS-NAME,Google Drive
+# DOMAIN,www.googleapis.com
